@@ -20,8 +20,8 @@ devDependencies:
     specifier: 1.2.79
     version: 1.2.79
   '@nuxt/test-utils':
-    specifier: 4.4.0
-    version: 4.4.0(happy-dom@21.0.4)(nuxt@4.7.1)(rolldown@1.4.0)(vite@8.4.1)(vitest@5.1.2)(vue@3.5.47)(webpack@5.113.0)
+    specifier: 4.5.0
+    version: 4.5.0(happy-dom@21.0.4)(nuxt@4.7.1)(rolldown@1.4.0)(vite@8.4.1)(vitest@5.1.2)(vue-router@4.6.5)(vue@3.5.47)(webpack@5.113.0)
   '@nuxt/ui':
     specifier: 2.22.3
     version: 2.22.3(rolldown@1.4.0)(vite@8.4.1)(vue@3.5.47)
@@ -60,15 +60,15 @@ packages:
   /@antfu/install-pkg@1.1.0:
     resolution: {integrity: sha512-MGQsmw10ZyI+EJo45CdSER4zEb+p31LpDAFp2Z3gkSd1yqVZGi0Ebx++YTEMonJy4oChEMLsxZ64j8FH6sSqtQ==}
     dependencies:
-      package-manager-detector: 1.9.0
-      tinyexec: 1.4.0
+      package-manager-detector: 1.10.0
+      tinyexec: 1.5.1
     dev: true
 
   /@antfu/install-pkg@2.1.0:
     resolution: {integrity: sha512-sdg9NxU3zR4Mnawfbc/x6GB5Wf17WYud5qOuEuxXjaKpYpMkISSJEjItGebXJ2bQ4DIcly4NYH23mtkGJjvKUw==}
     dependencies:
-      package-manager-detector: 1.9.0
-      tinyexec: 1.4.0
+      package-manager-detector: 1.10.0
+      tinyexec: 1.5.1
     dev: true
 
   /@antfu/utils@8.1.1:
@@ -367,14 +367,6 @@ packages:
       '@babel/helper-validator-identifier': 8.0.6
     dev: true
 
-  /@clack/core@1.5.1:
-    resolution: {integrity: sha512-iHTrHA8MtVuLl2TfZySmcKv1qO2PoyC9Z7pfSDozEuV5vtY3/wcOPKJXlqJ5Oq2Cx5DDGQGAMVx6HZfRRoVEbQ==}
-    engines: {node: '>= 20.12.0'}
-    dependencies:
-      fast-wrap-ansi: 0.2.2
-      sisteransi: 1.0.5
-    dev: true
-
   /@clack/core@1.6.0:
     resolution: {integrity: sha512-4GZynIB2IIe431odxesswvWTCP6orvqd6e2b07b3VFWBQRqUqIHc/EPIZwFoKS692QBp+ooPuXKaJV8g4kXuYA==}
     engines: {node: '>= 20.12.0'}
@@ -382,16 +374,6 @@ packages:
       fast-string-width: 3.0.2
       fast-wrap-ansi: 0.2.2
       sisteransi: 2.0.1
-    dev: true
-
-  /@clack/prompts@1.8.1:
-    resolution: {integrity: sha512-dlT1m5e/0yUL0kRNcQn7yGLVThkgbB0Ga/1AmfDDC/8ik6AIiSf2QLQO2zPYvefsHP0aFgxO93cVLCCfDp7kzQ==}
-    engines: {node: '>= 20.12.0'}
-    dependencies:
-      '@clack/core': 1.5.1
-      fast-string-width: 3.0.2
-      fast-wrap-ansi: 0.2.2
-      sisteransi: 1.0.5
     dev: true
 
   /@clack/prompts@1.9.0:
@@ -496,8 +478,8 @@ packages:
     resolution: {integrity: sha512-VQ//F58HTu1hlbYlYhw82ozjZxfCp3aunegnzTwpgla00Y/jyNDvckHMIlMf+Ynw3B2kLvSXaumjfEC6Iv88DA==}
     dependencies:
       nostics: 1.4.0
-      package-manager-detector: 1.9.0
-      tinyexec: 1.4.0
+      package-manager-detector: 1.10.0
+      tinyexec: 1.5.1
     dev: true
 
   /@dxup/nuxt@0.5.11(@nuxt/schema@4.7.1)(jiti@2.7.0)(rolldown@1.4.0)(vite@8.4.1)(webpack@5.113.0):
@@ -1203,7 +1185,7 @@ packages:
       jiti: 2.7.0
       my-bad: 1.3.1(vite@8.4.1)
       obug: 3.0.0
-      package-manager-detector: 1.9.0
+      package-manager-detector: 1.10.0
       pathe: 2.0.3
       perfect-debounce: 2.1.0
       pkg-types: 2.4.0
@@ -1213,7 +1195,7 @@ packages:
       srvx: 1.0.8
       std-env: 4.3.0
       tinyclip: 1.0.3
-      tinyexec: 1.4.0
+      tinyexec: 1.5.1
       uqr: 0.1.3
       verkit: 0.5.0
     transitivePeerDependencies:
@@ -1365,14 +1347,14 @@ packages:
       klona: 2.0.6
       microdiff: 1.6.0
       nostics: 1.4.0
-      package-manager-detector: 1.9.0
+      package-manager-detector: 1.10.0
       pathe: 2.0.3
       rc9: 3.1.0
       rolldown: 1.3.4
       rou3: 1.0.0
       scule: 1.3.0
       std-env: 4.3.0
-      tinyexec: 1.4.0
+      tinyexec: 1.5.1
       tinyglobby: 0.2.17
       unctx: 3.0.1(magic-string@1.4.5)(rolldown@1.3.4)(unplugin@3.7.0)
       unrouting: 0.3.3
@@ -1423,14 +1405,14 @@ packages:
       klona: 2.0.6
       microdiff: 1.6.0
       nostics: 1.4.0
-      package-manager-detector: 1.9.0
+      package-manager-detector: 1.10.0
       pathe: 2.0.3
       rc9: 3.1.0
       rolldown: 1.4.0
       rou3: 1.0.0
       scule: 1.3.0
       std-env: 4.3.0
-      tinyexec: 1.4.0
+      tinyexec: 1.5.1
       tinyglobby: 0.2.17
       unctx: 3.0.1(magic-string@1.4.5)(rolldown@1.4.0)(unplugin@3.7.0)
       unrouting: 0.3.3
@@ -1479,14 +1461,14 @@ packages:
       klona: 2.0.6
       microdiff: 1.6.0
       nostics: 1.4.0
-      package-manager-detector: 1.9.0
+      package-manager-detector: 1.10.0
       pathe: 2.0.3
       rc9: 3.1.0
       rolldown: 1.4.0
       rou3: 1.0.0
       scule: 1.3.0
       std-env: 4.3.0
-      tinyexec: 1.4.0
+      tinyexec: 1.5.1
       tinyglobby: 0.2.17
       unctx: 3.0.1(magic-string@1.4.5)(rolldown@1.4.0)(unplugin@3.7.0)
       unrouting: 0.3.3
@@ -1709,12 +1691,13 @@ packages:
       std-env: 4.3.0
     dev: true
 
-  /@nuxt/test-utils@4.4.0(happy-dom@21.0.4)(nuxt@4.7.1)(rolldown@1.4.0)(vite@8.4.1)(vitest@5.1.2)(vue@3.5.47)(webpack@5.113.0):
-    resolution: {integrity: sha512-ptXsLEdlh676GVNDwFiFjAbttuTRUq3MBlJFGYqQQK4+IKS2Qo9dhxjqkckxFIuIoy5VjquZVARq+q+yKQR/6w==}
+  /@nuxt/test-utils@4.5.0(happy-dom@21.0.4)(nuxt@4.7.1)(rolldown@1.4.0)(vite@8.4.1)(vitest@5.1.2)(vue-router@4.6.5)(vue@3.5.47)(webpack@5.113.0):
+    resolution: {integrity: sha512-f+dZAoMuf8MIT6HQyzFlgACrIyskt27P+2BHoX3HT4dYWCLla8XL1yPpV76/uA0Ep3ky+SRnW/iD1rSQ8cwW9A==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
     peerDependencies:
       '@cucumber/cucumber': '>=11.0.0'
       '@jest/globals': '>=30.0.0'
+      '@nuxt/schema': ^3.21.0 || ^4.0.0 || ^5.0.0-0
       '@playwright/test': ^1.43.1
       '@testing-library/vue': ^8.0.1
       '@vitest/ui': '*'
@@ -1724,12 +1707,16 @@ packages:
       jsdom: '>=27.4.0'
       nuxt: ^3.21.0 || ^4.0.0 || ^5.0.0-0
       playwright-core: ^1.43.1
+      vite: ^6.0.0 || ^7.0.0 || ^8.0.0
       vitest: ^4.0.2 || ^5.0.0
       vue: ^3.5.0
+      vue-router: ^4.0.0 || ^5.0.0
     peerDependenciesMeta:
       '@cucumber/cucumber':
         optional: true
       '@jest/globals':
+        optional: true
+      '@nuxt/schema':
         optional: true
       '@playwright/test':
         optional: true
@@ -1749,36 +1736,41 @@ packages:
         optional: true
       playwright-core:
         optional: true
+      vite:
+        optional: true
       vitest:
         optional: true
+      vue-router:
+        optional: true
     dependencies:
-      '@clack/prompts': 1.8.1
+      '@clack/prompts': 1.9.0
       '@nuxt/devtools-kit': 3.4.4(magic-string@1.4.5)(rolldown@1.4.0)(unplugin@3.7.0)(vite@8.4.1)
       '@nuxt/kit': 4.7.1(@nuxt/schema@4.7.1)(jiti@2.7.0)(magic-string@1.4.5)(rolldown@1.4.0)(unplugin@3.7.0)
       consola: 3.4.2
       defu: 6.1.7
       exsolve: 1.2.0
-      fake-indexeddb: 6.2.8
+      fake-indexeddb: 6.2.9
       get-port-please: 3.2.0
       happy-dom: 21.0.4
       magic-string: 1.4.5
       nuxt: 4.7.1(acorn@8.19.0)(rolldown@1.4.0)(vite@8.4.1)(webpack@5.113.0)
       ofetch: 1.5.1
       oxc-walker: 1.1.1(rolldown@1.4.0)
-      package-manager-detector: 1.9.0
+      package-manager-detector: 1.10.0
       pathe: 2.0.3
       perfect-debounce: 2.1.0
       radix3: 1.1.2
       std-env: 4.3.0
-      tinyexec: 1.4.0
+      tinyexec: 1.5.1
       ufo: 1.6.4
       unplugin: 3.7.0(esbuild@0.28.2)(rolldown@1.4.0)(rollup@4.68.8)(vite@8.4.1)(webpack@5.113.0)
+      vite: 8.4.1(jiti@2.7.0)
       vitest: 5.1.2(happy-dom@21.0.4)(vite@8.4.1)
-      vitest-environment-nuxt: 2.0.0(happy-dom@21.0.4)(nuxt@4.7.1)(rolldown@1.4.0)(vite@8.4.1)(vitest@5.1.2)(vue@3.5.47)(webpack@5.113.0)
+      vitest-environment-nuxt: 2.0.0(happy-dom@21.0.4)(nuxt@4.7.1)(rolldown@1.4.0)(vite@8.4.1)(vitest@5.1.2)(vue-router@4.6.5)(vue@3.5.47)(webpack@5.113.0)
       vue: 3.5.47
+      vue-router: 4.6.5(vue@3.5.47)
     transitivePeerDependencies:
       - '@farmfe/core'
-      - '@nuxt/schema'
       - '@oxc-project/types'
       - '@rsbuild/core'
       - '@rspack/core'
@@ -1793,7 +1785,6 @@ packages:
       - rolldown
       - rollup
       - unloader
-      - vite
       - webpack
     dev: true
 
@@ -4769,8 +4760,8 @@ packages:
     resolution: {integrity: sha512-h1pQPR9XoeSMdntRNCjyTznaume4UpfXrULBnlkZ2CUM/G5eSa+pBByGldO5uR8dxbPC+OuJXsPPNf+JZ81ADg==}
     dev: true
 
-  /fake-indexeddb@6.2.8:
-    resolution: {integrity: sha512-mpVW/HLUqwKXJ6F/s0hMgdK1eQfM4ncTHDioNGHWL0WKV3VcZCoZq1NKgboBbAge07aRCO7L48yziKssL59XEQ==}
+  /fake-indexeddb@6.2.9:
+    resolution: {integrity: sha512-riYRHgdGy2MzV5yqahreP5RmPUFNSQqQvJo1NfJri+p3OjBE9x1wF4xx1Ibvr47AZEjHOsBUVSLl5ihaGkmEWg==}
     engines: {node: '>=18'}
     dev: true
 
@@ -6507,8 +6498,8 @@ packages:
       rolldown: 1.4.0
     dev: true
 
-  /package-manager-detector@1.9.0:
-    resolution: {integrity: sha512-zAMfbta9nPA8AKkA4WdmNAT8R8s6Dk0/xwPsqNnRidMFcLo1YkLuPDTgs2f64XdzS8vbLNnoJ+uUIkgbz7oRHA==}
+  /package-manager-detector@1.10.0:
+    resolution: {integrity: sha512-FlC7wr4YYRfVyk1E3u3qwi7Vh6qVvPowYkHQSDEoSKCN0o0F7w0TzNfJSBb/1rwEQbU3c96Exx/2vMYiCIx+wQ==}
     dev: true
 
   /parseurl@1.3.3:
@@ -7148,10 +7139,6 @@ packages:
     resolution: {integrity: sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==}
     engines: {node: '>=14'}
 
-  /sisteransi@1.0.5:
-    resolution: {integrity: sha512-bLGGlR1QxBcynn2d5YmDX4MGjlZvy2MRBDRNHLJ8VI6l6+9FUiyTFNJ0IveOSP0bcXgVDPRcfGqA0pjaqUpfVg==}
-    dev: true
-
   /sisteransi@2.0.1:
     resolution: {integrity: sha512-Xeg0ma58PRiVJnAZKotI4Re8LKcjRIvle3ynYviPguyb7NVYgMqnhCf0zQxxkKj26vxL0ZPsC9cicDyRDeZbwA==}
     engines: {node: '>=20'}
@@ -7486,8 +7473,8 @@ packages:
     engines: {node: ^16.14.0 || >= 17.3.0}
     dev: true
 
-  /tinyexec@1.4.0:
-    resolution: {integrity: sha512-PV6lIcJQh57aFeJDwx16JNHmgFRh5xguzallrDW1qe8nAghYgr5MKz2K5k7wEyV/ygZhdnIAP8+HZSarHPBCsg==}
+  /tinyexec@1.5.1:
+    resolution: {integrity: sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==}
     engines: {node: '>=18'}
     dev: true
 
@@ -8173,7 +8160,7 @@ packages:
       chokidar: 6.0.0
       clickable-path: 0.1.1
       picomatch: 4.0.7
-      tinyexec: 1.4.0
+      tinyexec: 1.5.1
       vite: 8.4.1(jiti@2.7.0)
     dev: true
 
@@ -8231,10 +8218,10 @@ packages:
       napi-windows-process-start-time: 0.1.0
     dev: true
 
-  /vitest-environment-nuxt@2.0.0(happy-dom@21.0.4)(nuxt@4.7.1)(rolldown@1.4.0)(vite@8.4.1)(vitest@5.1.2)(vue@3.5.47)(webpack@5.113.0):
+  /vitest-environment-nuxt@2.0.0(happy-dom@21.0.4)(nuxt@4.7.1)(rolldown@1.4.0)(vite@8.4.1)(vitest@5.1.2)(vue-router@4.6.5)(vue@3.5.47)(webpack@5.113.0):
     resolution: {integrity: sha512-zEGFRiCAaRR3fHnqISHKMNTRvCzkQEI1XyFeqNgR2IBD0oYkfZ1rUHwi7C+h3Cns3KPykfB0av1B3MtLEbChDw==}
     dependencies:
-      '@nuxt/test-utils': 4.4.0(happy-dom@21.0.4)(nuxt@4.7.1)(rolldown@1.4.0)(vite@8.4.1)(vitest@5.1.2)(vue@3.5.47)(webpack@5.113.0)
+      '@nuxt/test-utils': 4.5.0(happy-dom@21.0.4)(nuxt@4.7.1)(rolldown@1.4.0)(vite@8.4.1)(vitest@5.1.2)(vue-router@4.6.5)(vue@3.5.47)(webpack@5.113.0)
     transitivePeerDependencies:
       - '@cucumber/cucumber'
       - '@farmfe/core'
@@ -8266,6 +8253,7 @@ packages:
       - vite
       - vitest
       - vue
+      - vue-router
       - webpack
     dev: true
 
@@ -8321,7 +8309,7 @@ packages:
       picomatch: 4.0.7
       std-env: 4.3.0
       tinybench: 6.2.3
-      tinyexec: 1.4.0
+      tinyexec: 1.5.1
       tinyglobby: 0.2.17
       vite: 8.4.1(jiti@2.7.0)
       why-is-node-running: 3.2.1
