@@ -10,11 +10,11 @@
     "postinstall": "nuxt prepare"
   },
   "devDependencies": {
-    "@iconify-json/codicon": "1.2.79",
+    "@iconify-json/codicon": "1.2.80",
     "@nuxt/test-utils": "4.5.0",
     "@nuxt/ui": "2.22.3",
     "@nuxtjs/tailwindcss": "6.14.0",
-    "@unocss/nuxt": "66.14.0",
+    "@unocss/nuxt": "66.15.0",
     "@vueuse/nuxt": "15.1.0",
     "happy-dom": "21.0.4",
     "nuxt": "4.7.1",
